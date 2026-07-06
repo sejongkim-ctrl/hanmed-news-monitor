@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>수壽 Daily — 2026.07.07 (화)</title>
+  <!-- GA4 -->
+  
+  <style>
+    /* ── Reset & Base ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --red:    #891C21;
+      --red-light: #A82830;
+      --gold:   #C5A774;
+      --gold-light: #EDE4D4;
+      --bg:     #FFFFFF;
+      --bg-alt: #FAFAFA;
+      --text:   #191919;
+      --text-secondary: #555555;
+      --muted:  #999999;
+      --border: #EEEEEE;
+      --card-shadow: 0 1px 3px rgba(0,0,0,0.06);
+      --card-shadow-hover: 0 6px 20px rgba(0,0,0,0.08);
+      --radius: 12px;
+      --transition: 0.2s ease;
+    }
+
+    body {
+      font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ── Slim Header (뉴닉 스타일) ── */
+    .site-header {
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      background: rgba(255,255,255,0.92);
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .header-logo {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--red);
+      letter-spacing: -0.03em;
+    }
+
+    .header-divider {
+      width: 1px;
+      height: 16px;
+      background: var(--border);
+    }
+
+    .header-subtitle {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .header-date {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    /* ── Hero Banner ── */
+    .hero {
+      background: var(--red);
+      padding: 40px 24px 36px;
+      text-align: center;
+    }
+
+    .hero .brand-tag {
+      font-size: 11px;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+
+    .hero .hero-desc {
+      font-size: 14px;
+      color: rgba(255,255,255,0.7);
+      margin-top: 10px;
+    }
+
+    /* ── Container ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px 20px 60px;
+    }
+
+    /* ── Section Header (뉴닉 스타일 태그) ── */
+    .section {
+      margin-bottom: 48px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .section-tag .tag-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+
+    .section-tag.kin .tag-dot {
+      background: var(--gold);
+    }
+
+    .section-count {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    /* ── Featured Card (1건, 뉴닉 히어로 카드) ── */
+    .featured-card {
+      display: block;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 28px 24px;
+      margin-bottom: 16px;
+      transition: box-shadow var(--transition), transform var(--transition);
+      cursor: pointer;
+      position: relative;
+      color: inherit;
+    }
+
+    .featured-card:hover { text-decoration: none; }
+
+    .featured-card:hover {
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-2px);
+    }
+
+    .featured-card .card-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--red);
+      background: rgba(137,28,33,0.08);
+      border-radius: 4px;
+      padding: 3px 8px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .featured-card .card-source {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .featured-card .card-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 12px;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .featured-card .card-title a { color: var(--text); }
+    .featured-card .card-title a:hover { color: var(--red); text-decoration: none; }
+
+    .featured-card .card-summary {
+      font-size: 14px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .featured-card .card-cta {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--red);
+      transition: opacity var(--transition);
+    }
+
+    .featured-card .card-cta:hover {
+      opacity: 0.7;
+      text-decoration: none;
+    }
+
+    /* ── Card Grid (2열, 뉴닉 핵심 레이아웃) ── */
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .grid-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 20px 18px;
+      transition: box-shadow var(--transition), transform var(--transition);
+      color: inherit;
+    }
+
+    .grid-card:hover { text-decoration: none; }
+
+    .grid-card:hover {
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-2px);
+    }
+
+    .grid-card .card-source {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .grid-card .card-title {
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--text);
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .grid-card .card-title a { color: var(--text); }
+    .grid-card .card-title a:hover { color: var(--red); text-decoration: none; }
+
+    .grid-card .card-summary {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-top: 8px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .grid-card .card-cta {
+      display: inline-block;
+      margin-top: 12px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--red);
+    }
+
+    .grid-card .card-cta:hover { text-decoration: none; opacity: 0.7; }
+
+    /* ── Compact List (10건 이후) ── */
+    .compact-list {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .compact-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 18px;
+      border-bottom: 1px solid var(--border);
+      transition: background var(--transition);
+    }
+
+    .compact-item:last-child {
+      border-bottom: none;
+    }
+
+    .compact-item:hover {
+      background: var(--bg-alt);
+    }
+
+    .compact-item .item-num {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      min-width: 20px;
+      text-align: center;
+    }
+
+    .compact-item .item-source {
+      font-size: 10px;
+      color: var(--muted);
+      white-space: nowrap;
+      min-width: 56px;
+    }
+
+    .compact-item .item-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text);
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .compact-item .item-title a { color: var(--text); }
+    .compact-item .item-title a:hover { color: var(--red); text-decoration: none; }
+
+    /* ── 더보기 토글 ── */
+    .more-toggle {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: center;
+      transition: all var(--transition);
+      font-family: inherit;
+    }
+
+    .more-toggle:hover {
+      border-color: var(--red);
+      color: var(--red);
+      background: rgba(137,28,33,0.03);
+    }
+
+    .list-hidden {
+      display: none;
+    }
+
+    .list-hidden.show {
+      display: block;
+    }
+
+    /* ── Kin Section (뉴닉 스타일 카드) ── */
+    .kin-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .kin-card {
+      display: block;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      transition: box-shadow var(--transition), transform var(--transition);
+      color: inherit;
+    }
+
+    .kin-card:hover {
+      box-shadow: var(--card-shadow-hover);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+
+    .kin-card .kin-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .kin-card .kin-category-tag {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--gold);
+      background: var(--gold-light);
+      border-radius: 4px;
+      padding: 2px 7px;
+    }
+
+    .kin-card .kin-keyword-tag {
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--primary);
+      background: #f5eaea;
+      border-radius: 4px;
+      padding: 2px 7px;
+    }
+
+    .kin-card .kin-stats {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .kin-card .kin-title {
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.45;
+      margin-bottom: 14px;
+      color: var(--text);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .kin-card .kin-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      transition: opacity var(--transition);
+    }
+
+    .kin-card .kin-cta:hover {
+      opacity: 0.7;
+      text-decoration: none;
+    }
+
+    /* ── Empty State ── */
+    .empty-state {
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 40px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* ── Subscribe Section ── */
+    .subscribe-section {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .subscribe-section h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .subscribe-section p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    #stibee-form-container {
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* ── Footer (뉴닉 스타일 미니멀) ── */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 20px 48px;
+      text-align: center;
+    }
+
+    .site-footer .footer-brand {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 12px;
+    }
+
+    .site-footer .footer-links {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .site-footer .footer-link {
+      font-size: 12px;
+      color: var(--muted);
+      transition: color var(--transition);
+    }
+
+    .site-footer .footer-link:hover {
+      color: var(--red);
+      text-decoration: none;
+    }
+
+    .site-footer .footer-meta {
+      font-size: 11px;
+      color: #CCCCCC;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 640px) {
+      .site-header { padding: 12px 16px; }
+      .header-logo { font-size: 16px; }
+      .hero { padding: 32px 16px 28px; }
+      .hero h1 { font-size: 22px; }
+      .container { padding: 24px 16px 48px; }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .kin-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .featured-card {
+        padding: 22px 20px 20px;
+      }
+
+      .featured-card .card-title {
+        font-size: 18px;
+      }
+
+      .grid-card {
+        padding: 18px 16px 14px;
+      }
+
+      .compact-item {
+        padding: 11px 14px;
+        gap: 8px;
+      }
+
+      .compact-item .item-source {
+        min-width: 44px;
+        font-size: 9px;
+      }
+
+      .compact-item .item-title {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── Sticky Header (뉴닉 스타일) ── -->
+  <header class="site-header">
+    <div class="header-left">
+      <span class="header-logo">수壽 Daily</span>
+      <span class="header-divider"></span>
+      <span class="header-subtitle">한의계 뉴스 브리핑</span>
+    </div>
+    <span class="header-date">2026.07.07 (화)</span>
+  </header>
+
+  <!-- ── Hero ── -->
+  <div class="hero">
+    <div class="brand-tag">한의사가 만든 한의 브랜드, 수壽</div>
+    <h1>오늘의 한의계 브리핑</h1>
+    <div class="hero-desc">
+      
+        뉴스 20건 + 환자 질문 15건
+      
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- ── 섹션 1: 한의계 뉴스 ── -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag">
+          <span class="tag-dot"></span>
+          오늘의 한의계 뉴스
+        </span>
+        
+        <span class="section-count">20건</span>
+        
+      </div>
+
+      
+
+        
+        
+        <a class="featured-card" href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62797&amp;id=1&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62797">
+          <span class="card-badge">Today's Pick</span>
+          
+          <div class="card-source">민족의학신문</div>
+          
+          <div class="card-title">경기도한의사회 회원 친선 골프대회…단체전 우승 성남분회</div>
+          
+          <span class="card-cta">원문 보기 →</span>
+        </a>
+
+        
+        
+        <div class="card-grid">
+          
+          <a class="grid-card" href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62796&amp;id=2&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62796">
+            
+            <div class="card-source">민족의학신문</div>
+            
+            <div class="card-title">한의약건강증진성과대회…최우수상 충북 음성군보건소</div>
+            
+            <span class="card-cta">원문 보기 →</span>
+          </a>
+          
+          <a class="grid-card" href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62795&amp;id=3&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62795">
+            
+            <div class="card-source">민족의학신문</div>
+            
+            <div class="card-title">한방병협, “치료비 페이백 암치료 한방병원 근절돼야…정부에 협력”</div>
+            
+            <span class="card-cta">원문 보기 →</span>
+          </a>
+          
+          <a class="grid-card" href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62794&amp;id=4&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62794">
+            
+            <div class="card-source">민족의학신문</div>
+            
+            <div class="card-title">한의약진흥원, ‘한의원에서 외국인 환자 진료’ 역량강화 교육 실시</div>
+            
+            <span class="card-cta">원문 보기 →</span>
+          </a>
+          
+          <a class="grid-card" href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62793&amp;id=5&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62793">
+            
+            <div class="card-source">민족의학신문</div>
+            
+            <div class="card-title">제주한의약연, 개원 10주년 맞아 제주형 한의약 산업 육성 논의한다</div>
+            
+            <span class="card-cta">원문 보기 →</span>
+          </a>
+          
+          <a class="grid-card" href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62792&amp;id=6&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62792">
+            
+            <div class="card-source">민족의학신문</div>
+            
+            <div class="card-title">자생, 한약재 ‘구척’의 골 손상 억제 기전 확인했다</div>
+            
+            <span class="card-cta">원문 보기 →</span>
+          </a>
+          
+          <a class="grid-card" href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62774&amp;id=7&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62774">
+            
+            <div class="card-source">민족의학신문</div>
+            
+            <div class="card-title">歷代名醫醫案 (510) - 金賢濟의 醫案(1)</div>
+            
+            <span class="card-cta">원문 보기 →</span>
+          </a>
+          
+        </div>
+        
+
+        
+        
+        <div class="compact-list">
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62773">
+            <span class="item-num">8</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62773&amp;id=8&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">＜고의서산책/1207＞ - 『醫學源流』②</a>
+            </span>
+          </div>
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62790">
+            <span class="item-num">9</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62790&amp;id=9&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">대구한의대 침구학회 학생, 경산 용암리 농촌 방문 한의의료봉사 나서</a>
+            </span>
+          </div>
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62789">
+            <span class="item-num">10</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62789&amp;id=10&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">충남한의사회-심평원 대전충청본부 ‘진료환경 개선 및 도민 건강증진’ 논의</a>
+            </span>
+          </div>
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62788">
+            <span class="item-num">11</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62788&amp;id=11&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">10년 이어진 약침 지원… 동의한의대, 동비학회에 감사패</a>
+            </span>
+          </div>
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62786">
+            <span class="item-num">12</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62786&amp;id=12&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">한의약 관련 최신 통계-이슈 담긴 ’2024 한국한의약연감‘ 발간</a>
+            </span>
+          </div>
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62785">
+            <span class="item-num">13</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62785&amp;id=13&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">연평균 2384개 의료기관 폐업…진료기록 국가 관리 강화한다</a>
+            </span>
+          </div>
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62775">
+            <span class="item-num">14</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62775&amp;id=14&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">[한의사 김형찬의 도서비평] 생각이 유연해야 몸도 부드러워진다</a>
+            </span>
+          </div>
+          
+          <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62772">
+            <span class="item-num">15</span>
+            <span class="item-source">민족의학신문</span>
+            <span class="item-title">
+              <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62772&amp;id=15&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">돌봄을돌보다 (6) 예측 불가능한 스트레스, 우리를 병들게 한다</a>
+            </span>
+          </div>
+          
+        </div>
+
+        
+        
+        <div class="list-hidden" id="moreNews">
+          <div class="compact-list" style="margin-top: 12px;">
+            
+            <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62784">
+              <span class="item-num">16</span>
+              <span class="item-source">민족의학신문</span>
+              <span class="item-title">
+                <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62784&amp;id=16&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">한의학연, 후베이중의약대와 전통의약 R&amp;D 혁신 국제 세미나</a>
+              </span>
+            </div>
+            
+            <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62783">
+              <span class="item-num">17</span>
+              <span class="item-source">민족의학신문</span>
+              <span class="item-title">
+                <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62783&amp;id=17&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">한의협, 정부 ‘가짜 진료’ 적발 나서자 “환자 이용한 불법 행위 근절해야”</a>
+              </span>
+            </div>
+            
+            <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62782">
+              <span class="item-num">18</span>
+              <span class="item-source">민족의학신문</span>
+              <span class="item-title">
+                <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62782&amp;id=18&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">충남한의사회, 다문화 및 다자녀 가정 한의약 지원 사업 홍보</a>
+              </span>
+            </div>
+            
+            <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62780">
+              <span class="item-num">19</span>
+              <span class="item-source">민족의학신문</span>
+              <span class="item-title">
+                <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62780&amp;id=19&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">&#34;침 치료 받은 파킨슨병 환자, 레보도파 약물 사용 및 사망위험 10% 적어&#34;</a>
+              </span>
+            </div>
+            
+            <div class="compact-item" data-article-url="http://www.mjmedi.com/news/articleView.html?idxno=62779">
+              <span class="item-num">20</span>
+              <span class="item-source">민족의학신문</span>
+              <span class="item-title">
+                <a href="go.html?url=http%3A%2F%2Fwww.mjmedi.com%2Fnews%2FarticleView.html%3Fidxno%3D62779&amp;id=20&amp;date=2026-07-07&amp;type=news" target="_blank" rel="noopener">건보공단, 필리핀 건강보험청에 웨비나로 급여관리 등 노하우 전수</a>
+              </span>
+            </div>
+            
+          </div>
+        </div>
+        <button class="more-toggle" id="moreToggle" onclick="toggleMore()">
+          나머지 5건 더보기
+        </button>
+        
+
+        
+
+      
+    </section>
+
+    <!-- ── 섹션 2: Pro 전용 환자 질문 ── -->
+    
+    <section class="section">
+      <div class="section-header">
+        <span class="section-tag kin">
+          <span class="tag-dot"></span>
+          Pro 전용 — 오늘의 환자 질문
+        </span>
+        <span class="section-count">15건</span>
+      </div>
+
+      <div class="kin-grid">
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70307%26docId%3D492636696%26kinsrch_src%3Dpc_nx_urb%26qb%3D7IKs7Zal6rO17KeE64uoIO2aqOqzvA%253D%253D&amp;id=1&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">사향공진단 효과</span>
+            
+          </div>
+          <div class="kin-title">사향공진단 효과잘 보는 방법이 따로있나요?</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70305%26docId%3D493665040%26kinsrch_src%3Dpc_nx_urb%26qb%3D7IKs7Zal6rO17KeE64uoIO2aqOqzvA%253D%253D&amp;id=2&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">사향공진단 효과</span>
+            
+          </div>
+          <div class="kin-title">사향공진단비싼 이유가 있나요? (강남사향공진단효과)(공진단)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70305%26docId%3D494145178%26kinsrch_src%3Dpc_nx_urb%26qb%3D7IKs7Zal6rO17KeE64uoIO2aqOqzvA%253D%253D&amp;id=3&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">사향공진단 효과</span>
+            
+          </div>
+          <div class="kin-title">공진단사향효과차이 있나요(신사공진단사향)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70305%26docId%3D494128502%26kinsrch_src%3Dpc_nx_urb%26qb%3D7IKs7Zal6rO17KeE64uoIO2aqOqzvA%253D%253D&amp;id=4&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">사향공진단 효과</span>
+            
+          </div>
+          <div class="kin-title">사향공진단효능몸의 연비도 좋아질까요 (청담사향공진단효능)(강남사향공진단효능)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70305%26docId%3D493990243%26kinsrch_src%3Dpc_nx_urb%26qb%3D7IKs7Zal6rO17KeE64uoIO2aqOqzvA%253D%253D&amp;id=5&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">사향공진단 효과</span>
+            
+          </div>
+          <div class="kin-title">사향공진단효능나이 들수록 더 필요한가요 (청담사향공진단효능)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70305%26docId%3D494145177%26kinsrch_src%3Dpc_nx_urb%26qb%3D6rO17KeE64uoIO2aqOuKpQ%253D%253D&amp;id=6&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">공진단 효능</span>
+            
+          </div>
+          <div class="kin-title">공진단효능아침피로에도효과있나(강남공진단효능)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70305%26docId%3D493990254%26kinsrch_src%3Dpc_nx_urb%26qb%3D6rO17KeE64uoIO2aqOuKpQ%253D%253D&amp;id=7&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">공진단 효능</span>
+            
+          </div>
+          <div class="kin-title">공진단효능중년 건강관리용으로 어떤가요 (강남공진단효능)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70305%26docId%3D494045962%26kinsrch_src%3Dpc_nx_urb%26qb%3D6rO17KeE64uoIO2aqOuKpQ%253D%253D&amp;id=8&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">공진단</span>
+            
+            
+            <span class="kin-keyword-tag">공진단 효능</span>
+            
+          </div>
+          <div class="kin-title">공진단효능피곤함이 오래가도 도움될까요 (청담공진단효능)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D703%26docId%3D494073807%26kinsrch_src%3Dpc_nx_urb%26qb%3D6rK97Jil6rOgIO2aqOuKpQ%253D%253D&amp;id=9&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">경옥고</span>
+            
+            
+            <span class="kin-keyword-tag">경옥고 효능</span>
+            
+          </div>
+          <div class="kin-title">녹내장 환자 인삼,경옥고섭취 가능 여부</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70301%26docId%3D491740267%26kinsrch_src%3Dpc_nx_urb%26qb%3D6rK97Jil6rOgIO2aqOuKpQ%253D%253D&amp;id=10&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">경옥고</span>
+            
+            
+            <span class="kin-keyword-tag">경옥고 효능</span>
+            
+          </div>
+          <div class="kin-title">녹용경옥고 효능알려주세요.</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70307%26docId%3D492895900%26kinsrch_src%3Dpc_nx_urb%26qb%3D6rK97Jil6rOgIO2aqOuKpQ%253D%253D&amp;id=11&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">경옥고</span>
+            
+            
+            <span class="kin-keyword-tag">경옥고 효능</span>
+            
+          </div>
+          <div class="kin-title">경옥고 효능과 부작용을 함께 고려해야 할까요? (인천경옥고 효능)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70306%26docId%3D493792020%26kinsrch_src%3Dpc_nx_urb%26qb%3D6rK97Jil6rOgIOuoueuKlOuylQ%253D%253D&amp;id=12&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">경옥고</span>
+            
+            
+            <span class="kin-keyword-tag">경옥고 먹는법</span>
+            
+          </div>
+          <div class="kin-title">경옥고언제부터 먹어야 하나요?</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70301%26docId%3D491485558%26kinsrch_src%3Dpc_nx_urb%26qb%3D64W57Jqp7ZWc7JW9IO2aqOqzvA%253D%253D&amp;id=13&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">녹용</span>
+            
+            
+            <span class="kin-keyword-tag">녹용한약 효과</span>
+            
+          </div>
+          <div class="kin-title">녹용 한약좋을까요?</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D70306%26docId%3D493781816%26kinsrch_src%3Dpc_nx_urb%26qb%3D64W57Jqp7ZWc7JW9IO2aqOqzvA%253D%253D&amp;id=14&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">녹용</span>
+            
+            
+            <span class="kin-keyword-tag">녹용한약 효과</span>
+            
+          </div>
+          <div class="kin-title">녹용이 면역력에 진짜 좋아요?</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+        <a class="kin-card" href="go.html?url=https%3A%2F%2Fkin.naver.com%2Fqna%2Fdetail.naver%3FdirId%3D71104%26docId%3D493817939%26kinsrch_src%3Dpc_nx_urb%26qb%3D64W57Jqp7ZWc7JW9IO2aqOqzvA%253D%253D&amp;id=15&amp;date=2026-07-07&amp;type=kin" target="_blank" rel="noopener">
+          <div class="kin-top">
+            
+            <span class="kin-category-tag">녹용</span>
+            
+            
+            <span class="kin-keyword-tag">녹용한약 효과</span>
+            
+          </div>
+          <div class="kin-title">녹용효능진짜 좋은건가요? 2세대 흑염소진액이랑 비교좀(서울녹용효능)</div>
+          <span class="kin-cta">답변하러 가기 →</span>
+        </a>
+        
+      </div>
+    </section>
+    
+
+    <!-- ── 구독 ── -->
+    <div class="subscribe-section">
+      <h3>수壽 Daily 뉴스레터 구독</h3>
+      <p>매일 아침 한의계 핵심 뉴스를 받아보세요.</p>
+      <div id="stibee-form-container">
+        구독 폼 준비 중입니다.
+      </div>
+    </div>
+
+  </div><!-- /.container -->
+
+  <!-- ── Footer ── -->
+  <footer class="site-footer">
+    <div class="footer-brand">수壽 Daily</div>
+    <div class="footer-links">
+      <a class="footer-link" href="https://sejongkim-ctrl.github.io/hanmed-news-monitor/archive/">지난 콘텐츠</a>
+      <span style="color: #E0E0E0;">|</span>
+      <span class="footer-link" style="cursor: default;">한의사가 만든 한의 브랜드, 수壽</span>
+    </div>
+    <div class="footer-meta">2026-07-07 08:36</div>
+  </footer>
+
+  <!-- ── Scripts ── -->
+  <script>
+  function toggleMore() {
+    var hidden = document.getElementById('moreNews');
+    var btn = document.getElementById('moreToggle');
+    if (!hidden || !btn) return;
+    if (hidden.classList.contains('show')) {
+      hidden.classList.remove('show');
+      btn.textContent = '나머지 ' + hidden.querySelectorAll('.compact-item').length + '건 더보기';
+    } else {
+      hidden.classList.add('show');
+      btn.textContent = '접기';
+    }
+  }
+
+  // ── Today's Pick 실시간 갱신 (Supabase 클릭 데이터) ──
+  
+  (function() {
+    var SUPABASE_URL = 'https://srtmrelxactmgwuxtmjf.supabase.co';
+    var SUPABASE_KEY = 'sb_publishable_zqpVoKuFZ1c2X4yXRW9zXw_uDoa5mL0';
+    var dateStr = '2026-07-07';
+
+    fetch(SUPABASE_URL + '/rest/v1/click_counts?article_date=eq.' + dateStr + '&order=click_count.desc&limit=1', {
+      headers: { 'apikey': SUPABASE_KEY }
+    })
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+      if (!data || !data.length || !data[0].article_url) return;
+
+      var topUrl = data[0].article_url;
+      var topClicks = data[0].click_count;
+      var featured = document.querySelector('.featured-card');
+      if (!featured) return;
+
+      // 이미 featured가 최다 클릭 기사면 클릭수 배지만 추가
+      if (featured.getAttribute('data-article-url') === topUrl) {
+        addClickBadge(featured, topClicks);
+        return;
+      }
+
+      // 최다 클릭 기사 카드 찾기 (grid-card 또는 compact-item)
+      var target = document.querySelector('[data-article-url="' + CSS.escape(topUrl) + '"]');
+      if (!target) return;
+
+      // featured 카드 내용을 target과 교체
+      swapToFeatured(featured, target, topClicks);
+    })
+    .catch(function() {});
+
+    function addClickBadge(card, clicks) {
+      var badge = card.querySelector('.card-badge');
+      if (badge && clicks > 0) {
+        badge.textContent = "Today's Pick · " + clicks + '회 조회';
+      }
+    }
+
+    function swapToFeatured(featured, target, clicks) {
+      // target에서 정보 추출
+      var targetUrl, targetTitle, targetSource, targetSummary, targetHref;
+
+      if (target.classList.contains('grid-card')) {
+        targetHref = target.getAttribute('href');
+        targetSource = target.querySelector('.card-source');
+        targetTitle = target.querySelector('.card-title');
+        targetSummary = target.querySelector('.card-summary');
+        targetSource = targetSource ? targetSource.textContent : '';
+        targetTitle = targetTitle ? targetTitle.textContent : '';
+        targetSummary = targetSummary ? targetSummary.textContent : '';
+      } else if (target.classList.contains('compact-item')) {
+        var link = target.querySelector('.item-title a');
+        targetHref = link ? link.getAttribute('href') : '';
+        targetSource = target.querySelector('.item-source');
+        targetTitle = target.querySelector('.item-title a');
+        targetSource = targetSource ? targetSource.textContent : '';
+        targetTitle = targetTitle ? targetTitle.textContent : '';
+        targetSummary = '';
+      } else {
+        return;
+      }
+
+      // 기존 featured 정보 저장
+      var oldHref = featured.getAttribute('href');
+      var oldUrl = featured.getAttribute('data-article-url');
+      var oldSource = featured.querySelector('.card-source');
+      var oldTitle = featured.querySelector('.card-title');
+      var oldSummary = featured.querySelector('.card-summary');
+      var oldSourceText = oldSource ? oldSource.textContent : '';
+      var oldTitleText = oldTitle ? oldTitle.textContent : '';
+      var oldSummaryText = oldSummary ? oldSummary.textContent : '';
+
+      // featured 업데이트
+      featured.setAttribute('href', targetHref);
+      featured.setAttribute('data-article-url', target.getAttribute('data-article-url'));
+      if (oldSource) oldSource.textContent = targetSource;
+      if (oldTitle) oldTitle.textContent = targetTitle;
+      if (oldSummary) oldSummary.textContent = targetSummary || '';
+      addClickBadge(featured, clicks);
+
+      // target 위치에 기존 featured 내용 넣기
+      if (target.classList.contains('grid-card')) {
+        target.setAttribute('href', oldHref);
+        target.setAttribute('data-article-url', oldUrl);
+        var ts = target.querySelector('.card-source');
+        var tt = target.querySelector('.card-title');
+        var tsum = target.querySelector('.card-summary');
+        if (ts) ts.textContent = oldSourceText;
+        if (tt) tt.textContent = oldTitleText;
+        if (tsum) tsum.textContent = oldSummaryText;
+      } else if (target.classList.contains('compact-item')) {
+        target.setAttribute('data-article-url', oldUrl);
+        var tSource = target.querySelector('.item-source');
+        var tLink = target.querySelector('.item-title a');
+        if (tSource) tSource.textContent = oldSourceText;
+        if (tLink) {
+          tLink.textContent = oldTitleText;
+          tLink.setAttribute('href', oldHref);
+        }
+      }
+    }
+  })();
+  
+  </script>
+
+</body>
+</html>
